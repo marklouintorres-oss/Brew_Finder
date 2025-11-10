@@ -1,0 +1,65 @@
+[
+    {
+        "id": "690748c61d692",
+        "username": "Mark",
+        "email": "Torres@gmil.com",
+        "password": "$2y$10$CfOLzsQcodVCgJ8dt1jkiuqXLY57dVeths9sMipMH.pxGER4Ahsw.",
+        "created_at": "2025-11-02 13:04:22",
+        "last_login": "2025-11-03 02:34:28",
+        "is_active": true
+    },
+    {
+        "id": "69076961c62ae",
+        "username": "Crislyn",
+        "email": "Crislyn@gmail.com",
+        "password": "$2y$10$Z95Lk9tHbscOag4fj1ZZWOJ1y3eARcCkYBG6Pn6AzkXM1glnlVwti",
+        "created_at": "2025-11-02 15:23:30",
+        "last_login": "2025-11-02 15:23:30",
+        "is_active": true
+    },
+    {
+        "id": "6908070f93228",
+        "username": "Mak",
+        "email": "Makoy@gmail.com",
+        "password": "$2y$10$LnvOZA1NDnXr6tUHKat.yuc4OGVbfZYzcv3W\/2dZA67Bguy3NL9V2",
+        "created_at": "2025-11-03 02:36:15",
+        "last_login": "2025-11-03 02:36:38",
+        "is_active": true
+    },
+    {
+        "id": "690a14d67b321",
+        "username": "Marktorres",
+        "email": "Marktorres@gmail.com",
+        "password": "$2y$10$ak4fhsnoaKfpXp2WFsw4C.Jz0D9OUF4m7nW3nhIL57TF997pXKvgm",
+        "created_at": "2025-11-04 15:59:34",
+        "last_login": "2025-11-04 15:59:34",
+        "is_active": true
+    },
+    {
+        "id": "690a18d306f22",
+        "username": "Jhon",
+        "email": "Jhon@gmail.com",
+        "password": "$2y$10$O1vwTitvCpfOoVph31ehpO.vZgV3TUg4TTMT4Aqw5qAH.oBP6TIRa",
+        "created_at": "2025-11-04 16:16:35",
+        "last_login": "2025-11-04 16:16:35",
+        "is_active": true
+    },
+    {
+        "id": "690a1d695b8f5",
+        "username": "angel",
+        "email": "angel@gmail.com",
+        "password": "$2y$10$T.UCwh8ca8xcLh\/Cd5T3N.caiZIO7hZySMto6bzvtELPfxJ5z3BE2",
+        "created_at": "2025-11-04 16:36:09",
+        "last_login": "2025-11-06 14:40:20",
+        "is_active": true
+    },
+    {
+        "id": "690dcce8cdb47",
+        "username": "Cring",
+        "email": "Cring@gmail.com",
+        "password": "$2y$10$70Av62kk6Q3Lf7EyYGo6LOkCDEQiELC76ZRaXDZXcqQ0jQkutWREW",
+        "created_at": "2025-11-07 11:41:45",
+        "last_login": "2025-11-07 11:41:45",
+        "is_active": true
+    }
+]
